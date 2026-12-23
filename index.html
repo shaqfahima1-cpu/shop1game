@@ -3,56 +3,74 @@
 <head>
 <meta charset="utf-8">
 <title>MAFY STORE | شحن جواهر فري فاير</title>
-<meta name="claude:search" content="متجر MAFY STORE (shop1game) لشحن جواهر فري فاير وباقات الجواهر بأسعار بالشيكل. صفحة داكنة بألوان بنفسجية وبرتقالية مع جواهر متوهجة، وأزرار طلب عبر واتساب، وطرق الدفع جوال باي وباي بال.">
+<meta name="claude:search" content="متجر MAFY STORE (shop1game) لشحن جواهر فري فاير والعضويات وبوياه باس بأسعار بالشيكل. تصميم داكن أنيق بلمسات ذهبية، اختيار الباقة وإدخال الـ ID ثم إرسال الطلب عبر واتساب، والدفع بجوال باي أو باي بال.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#0b0618;--bg2:#1a0b3a;--card:#ffffff12;--bd:#ffffff24;--tx:#fff;--mu:#c9bde8;--or:#ff7a1a;--yl:#ffc933;--cy:#2de2ff;--pk:#ff3d9a;
+:root{color-scheme:dark;--bg:#080a18;--s:#ffffff0d;--s2:#ffffff17;--bd:#ffffff1f;--tx:#f4f5ff;--mu:#a9adc9;--gold:#f5c451;--gold2:#ff9d2e;--cy:#35d6ff;--vi:#7c5cff;--wa:#25d366;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){color-scheme:dark}}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark}}
+:root[data-theme="dark"]{color-scheme:dark}
+html{height:100%;scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
 *{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth}
-body{font-family:'Tajawal',Tahoma,Arial,sans-serif;background:radial-gradient(1200px 600px at 80% -10%,#5b21b6 0,transparent 60%),radial-gradient(900px 500px at 0% 30%,#be185d55 0,transparent 60%),var(--bg);color:var(--tx);min-height:100vh;overflow-x:hidden;line-height:1.6}
-.wrap{max-width:980px;margin:0 auto;padding:20px 18px}
-.top{display:flex;justify-content:space-between;align-items:center;padding:6px 0 18px}
-.logo{font-weight:900;font-size:26px;letter-spacing:1px;background:linear-gradient(90deg,var(--yl),var(--or),var(--pk));-webkit-background-clip:text;background-clip:text;color:transparent;font-family:Arial Black,Tajawal,sans-serif}
-.site{font-size:13px;color:var(--mu);border:1px solid var(--bd);padding:4px 12px;border-radius:99px;direction:ltr}
-.hero{position:relative;text-align:center;padding:34px 16px 40px;border-radius:28px;border:1px solid var(--bd);background:linear-gradient(160deg,#ffffff14,#ffffff05);overflow:hidden}
-.hero:before{content:"";position:absolute;inset:-40%;background:conic-gradient(from 0deg,transparent,#ff7a1a33,transparent 30%,#2de2ff22,transparent 60%);animation:spin 14s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
-.hero>*{position:relative}
-.badge{display:inline-block;background:linear-gradient(90deg,var(--or),var(--pk));padding:5px 16px;border-radius:99px;font-weight:700;font-size:13px;margin-bottom:14px}
-h1{font-size:clamp(30px,7vw,54px);font-weight:900;line-height:1.2}
-h1 span{background:linear-gradient(90deg,var(--cy),#a78bfa,var(--pk));-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p{color:var(--mu);max-width:520px;margin:12px auto 22px}
-.gem{width:150px;height:150px;margin:0 auto 6px;filter:drop-shadow(0 0 28px #2de2ffaa);animation:fl 3.5s ease-in-out infinite}
-@keyframes fl{50%{transform:translateY(-12px) rotate(3deg)}}
-.btn{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(135deg,#25d366,#128c4a);color:#fff;text-decoration:none;font-weight:900;font-size:17px;padding:14px 28px;border-radius:16px;box-shadow:0 10px 30px #25d36655;transition:.2s}
-.btn:hover{transform:translateY(-3px) scale(1.03)}
-h2{text-align:center;font-size:30px;font-weight:900;margin:44px 0 6px}
-.sub{text-align:center;color:var(--mu);margin-bottom:24px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
-.pack{position:relative;text-align:center;padding:26px 20px;border-radius:24px;background:var(--card);border:1px solid var(--bd);backdrop-filter:blur(8px);transition:.25s}
-.pack:hover{transform:translateY(-6px);border-color:var(--cy);box-shadow:0 18px 50px #2de2ff30}
-.pack.best{border-color:var(--yl);box-shadow:0 0 0 1px var(--yl),0 18px 50px #ffc93340}
-.tag{position:absolute;top:14px;left:14px;background:var(--yl);color:#2b1700;font-size:12px;font-weight:900;padding:3px 12px;border-radius:99px}
-.pack svg{width:96px;height:96px;filter:drop-shadow(0 0 16px #2de2ff99)}
-.amt{font-size:38px;font-weight:900;color:#fff}
-.amt small{font-size:16px;color:var(--cy);font-weight:700}
-.price{font-size:30px;font-weight:900;margin:6px 0 16px;color:var(--yl)}
-.price small{font-size:16px}
-.pack .btn{width:100%;justify-content:center;font-size:16px;padding:12px}
-.pay{display:flex;gap:18px;flex-wrap:wrap;justify-content:center}
-.pm{flex:1 1 240px;max-width:340px;text-align:center;padding:24px;border-radius:22px;background:var(--card);border:1px solid var(--bd)}
-.pm .ic{width:58px;height:58px;border-radius:18px;margin:0 auto 10px;display:grid;place-items:center;font-size:28px;font-weight:900}
-.pm h3{font-size:22px}
-.pm p{color:var(--mu);font-size:14px}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;counter-reset:s}
-.st{padding:18px;border-radius:18px;background:var(--card);border:1px solid var(--bd);text-align:center;color:var(--mu)}
-.st:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:38px;height:38px;margin:0 auto 8px;border-radius:50%;background:linear-gradient(135deg,var(--or),var(--pk));color:#fff;font-weight:900}
-footer{text-align:center;color:var(--mu);font-size:13px;margin:44px 0 10px;padding-top:20px;border-top:1px solid var(--bd)}
-.fab{position:fixed;bottom:calc(18px + env(safe-area-inset-bottom,0px));left:18px;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px #25d36680;z-index:5;text-decoration:none;font-size:28px}
+body{font-family:'Tajawal',Tahoma,Arial,sans-serif;background:radial-gradient(900px 500px at 85% -5%,#3b2a9055,transparent 60%),radial-gradient(700px 420px at 0% 25%,#0e7aa433,transparent 60%),var(--bg);color:var(--tx);line-height:1.65;padding-bottom:96px;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#080a18ee;z-index:20}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:15;background:#080a18cc;backdrop-filter:blur(14px);border-bottom:1px solid var(--bd)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:62px}
+.logo{font-weight:900;font-size:22px;letter-spacing:.5px;background:linear-gradient(90deg,var(--gold),var(--gold2));-webkit-background-clip:text;background-clip:text;color:transparent;font-family:Arial Black,Tajawal,sans-serif}
+.logo small{display:block;font-size:10px;letter-spacing:2px;color:var(--mu);-webkit-text-fill-color:var(--mu);font-family:Tajawal,sans-serif;font-weight:500;margin-top:-4px;direction:ltr;text-align:right}
+.hbtn{display:inline-flex;gap:8px;align-items:center;text-decoration:none;color:#fff;background:var(--wa);padding:8px 16px;border-radius:12px;font-weight:700;font-size:14px}
+.hero{text-align:center;padding:46px 0 30px}
+.hero .gem{width:112px;height:112px;filter:drop-shadow(0 0 30px #35d6ff88);animation:fl 4s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-10px)}}
+h1{font-size:clamp(30px,7vw,52px);font-weight:900;line-height:1.25;margin-top:8px}
+h1 span{background:linear-gradient(90deg,var(--cy),var(--vi));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--mu);max-width:520px;margin:12px auto 20px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:24px}
+.chip{border:1px solid var(--bd);background:var(--s);padding:6px 14px;border-radius:99px;font-size:13px;color:var(--mu)}
+.cta{display:inline-block;background:linear-gradient(135deg,var(--gold),var(--gold2));color:#2a1700;font-weight:900;text-decoration:none;padding:14px 34px;border-radius:14px;box-shadow:0 10px 30px #f5c45140}
+h2{font-size:26px;font-weight:900;margin:40px 0 4px}
+.sub{color:var(--mu);margin-bottom:18px;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+.pack{position:relative;font:inherit;color:inherit;cursor:pointer;text-align:center;padding:20px 10px 16px;border-radius:20px;background:var(--s);border:1.5px solid var(--bd);transition:.2s}
+.pack:hover{transform:translateY(-4px);background:var(--s2)}
+.pack[aria-pressed=true]{border-color:var(--gold);background:#f5c4511a;box-shadow:0 0 0 3px #f5c45125}
+.pack[aria-pressed=true]:after{content:"✓";position:absolute;top:8px;left:8px;width:24px;height:24px;border-radius:50%;background:var(--gold);color:#2a1700;font-weight:900;display:grid;place-items:center;font-size:14px}
+.pack .ic{height:84px;display:flex;align-items:center;justify-content:center;font-size:56px}
+.pack svg{filter:drop-shadow(0 0 12px #35d6ff77)}
+.nm{font-weight:900;font-size:18px;margin-top:6px}
+.nm small{display:block;color:var(--mu);font-weight:500;font-size:12px}
+.pr{font-size:22px;font-weight:900;color:var(--gold);margin-top:6px}
+.pr small{font-size:13px;font-weight:700}
+.tag{position:absolute;top:-10px;right:50%;transform:translateX(50%);background:linear-gradient(90deg,var(--vi),var(--cy));font-size:11px;font-weight:900;padding:2px 12px;border-radius:99px;white-space:nowrap}
+.order{margin-top:44px;padding:24px;border-radius:24px;background:linear-gradient(160deg,#ffffff14,#ffffff06);border:1px solid var(--bd)}
+.order h2{margin:0 0 14px}
+.sum{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 16px;border-radius:14px;background:#00000040;margin-bottom:16px;font-weight:700}
+.sum b{color:var(--gold);font-size:20px}
+label{display:block;font-weight:700;margin:12px 0 6px;font-size:15px}
+input[type=text]{width:100%;font:inherit;font-size:17px;color:var(--tx);background:#00000050;border:1.5px solid var(--bd);border-radius:12px;padding:13px 14px;direction:ltr;text-align:right;outline:none}
+input[type=text]:focus{border-color:var(--cy)}
+.err{border-color:#ff5470!important}
+.hint{font-size:13px;color:var(--mu);margin-top:6px}
+.pm{display:flex;gap:10px;flex-wrap:wrap}
+.pm label{margin:0;flex:1 1 130px;cursor:pointer}
+.pm input{position:absolute;opacity:0}
+.pm span{display:block;text-align:center;padding:12px;border-radius:12px;border:1.5px solid var(--bd);background:#00000040;font-weight:700}
+.pm input:checked+span{border-color:var(--gold);background:#f5c4511a}
+.go{width:100%;margin-top:20px;font:inherit;font-weight:900;font-size:18px;color:#fff;background:linear-gradient(135deg,#25d366,#128c4a);border:0;border-radius:14px;padding:15px;cursor:pointer;box-shadow:0 10px 28px #25d36650}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;counter-reset:s}
+.st{padding:18px;border-radius:18px;background:var(--s);border:1px solid var(--bd);color:var(--mu);text-align:center}
+.st:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:36px;height:36px;margin:0 auto 8px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--gold2));color:#2a1700;font-weight:900}
+details{background:var(--s);border:1px solid var(--bd);border-radius:14px;padding:14px 16px;margin-bottom:10px}
+summary{font-weight:700;cursor:pointer}
+details p{color:var(--mu);margin-top:8px;font-size:15px}
+footer{text-align:center;color:var(--mu);font-size:13px;margin:44px 0 12px;padding-top:20px;border-top:1px solid var(--bd)}
+.bar{position:fixed;inset:auto 0 0;z-index:15;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:#0b0d20ee;backdrop-filter:blur(14px);border-top:1px solid var(--bd)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0}
+.bar div{font-weight:700;font-size:15px}.bar div b{color:var(--gold)}
+.bar a{background:linear-gradient(135deg,var(--gold),var(--gold2));color:#2a1700;font-weight:900;text-decoration:none;padding:11px 22px;border-radius:12px;white-space:nowrap}
 </style>
 </head>
 <body>
@@ -61,81 +79,78 @@ footer{text-align:center;color:var(--mu);font-size:13px;margin:44px 0 10px;paddi
 <symbol id="gem" viewBox="0 0 100 100"><path d="M25 12h50l20 25-45 53L5 37z" fill="url(#g1)"/><path d="M5 37h90M25 12l15 25 10 53 10-53 15-25M40 37h20" fill="none" stroke="#ffffffaa" stroke-width="2.5" stroke-linejoin="round"/><path d="M25 12l15 25H5z" fill="#fff" opacity=".35"/></symbol>
 </defs></svg>
 
-<div class="wrap">
-  <div class="top"><div class="logo">MAFY STORE</div><div class="site">shop1game</div></div>
+<header><div class="wrap"><div class="logo">MAFY STORE<small>shop1game</small></div><a class="hbtn wa" href="https://wa.me/970598438915">💬 واتساب</a></div></header>
 
-  <section class="hero">
-    <span class="badge">🔥 شحن فوري وآمن</span>
-    <svg class="gem" aria-hidden="true"><use href="#gem"/></svg>
-    <h1>شحن جواهر <span>فري فاير</span></h1>
-    <p>أرخص أسعار جواهر فري فاير مع خدمة سريعة وموثوقة. اختر باقتك وتواصل معنا على واتساب.</p>
-    <a class="btn" href="https://wa.me/970598438915?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B4%D8%AD%D9%86%20%D8%AC%D9%88%D8%A7%D9%87%D8%B1%20%D9%81%D8%B1%D9%8A%20%D9%81%D8%A7%D9%8A%D8%B1" target="_blank" rel="noopener">💬 تواصل عبر واتساب</a>
-  </section>
+<main class="wrap">
+<section class="hero">
+  <svg class="gem" aria-hidden="true"><use href="#gem"/></svg>
+  <h1>شحن جواهر <span>فري فاير</span></h1>
+  <p>اختر باقتك، أدخل الـ ID، وأرسل طلبك على واتساب بضغطة واحدة.</p>
+  <div class="chips"><span class="chip">🔒 الـ ID فقط، بدون كلمة مرور</span><span class="chip">💬 دعم مباشر عبر واتساب</span><span class="chip">₪ أسعار بالشيكل</span></div>
+  <a class="cta" href="#gems">اختر باقتك</a>
+</section>
 
-  <h2>باقات فري فاير 💎</h2>
-  <p class="sub">اختر الباقة المناسبة لك</p>
-  <div class="grid">
-    <div class="pack">
-      <svg aria-hidden="true"><use href="#gem"/></svg>
-      <div class="amt">110 <small>جوهرة</small></div>
-      <div class="price">4 <small>شيكل</small></div>
-      <a class="btn" href="https://wa.me/970598438915?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B4%D8%AD%D9%86%20110%20%D8%AC%D9%88%D9%87%D8%B1%D8%A9%20%D9%81%D8%B1%D9%8A%20%D9%81%D8%A7%D9%8A%D8%B1%20%D8%A8%D9%80%204%20%D8%B4%D9%8A%D9%83%D9%84" target="_blank" rel="noopener">🛒 اطلب الآن</a>
-    </div>
-    <div class="pack best">
-      <span class="tag">الأكثر طلباً</span>
-      <svg aria-hidden="true"><use href="#gem"/></svg>
-      <div class="amt">230 <small>جوهرة</small></div>
-      <div class="price">8 <small>شيكل</small></div>
-      <a class="btn" href="https://wa.me/970598438915?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B4%D8%AD%D9%86%20230%20%D8%AC%D9%88%D9%87%D8%B1%D8%A9%20%D9%81%D8%B1%D9%8A%20%D9%81%D8%A7%D9%8A%D8%B1%20%D8%A8%D9%80%208%20%D8%B4%D9%8A%D9%83%D9%84" target="_blank" rel="noopener">🛒 اطلب الآن</a>
-    </div>
-    <div class="pack">
-      <div style="font-size:72px;line-height:96px">📅</div>
-      <div class="amt" style="font-size:30px">الباقة الأسبوعية</div>
-      <div class="price">10 <small>شيكل</small></div>
-      <a class="btn" href="https://wa.me/970598438915" data-t="أريد الباقة الأسبوعية فري فاير بـ 10 شيكل">🛒 اطلب الآن</a>
-    </div>
-    <div class="pack">
-      <span class="tag" style="background:var(--pk);color:#fff">وفّر أكثر</span>
-      <div style="font-size:72px;line-height:96px">👑</div>
-      <div class="amt" style="font-size:30px">الباقة الشهرية</div>
-      <div class="price">39 <small>شيكل</small></div>
-      <a class="btn" href="https://wa.me/970598438915" data-t="أريد الباقة الشهرية فري فاير بـ 39 شيكل">🛒 اطلب الآن</a>
-    </div>
+<h2 id="gems">💎 باقات الجواهر</h2>
+<p class="sub">اضغط على الباقة لاختيارها</p>
+<div class="grid" id="g-gems"></div>
+
+<h2>👑 العضويات والباقات</h2>
+<p class="sub">عضويات وبوياه باس</p>
+<div class="grid" id="g-more"></div>
+
+<section class="order" id="order">
+  <h2>أكمل طلبك</h2>
+  <div class="sum"><span id="s-name">لم تختر باقة بعد</span><b id="s-price"></b></div>
+  <label for="pid">رقم الـ ID في فري فاير</label>
+  <input type="text" id="pid" inputmode="numeric" autocomplete="off" placeholder="مثال: 123456789">
+  <p class="hint">تجده في اللعبة بالضغط على صورة حسابك، تحت اسمك.</p>
+  <label>طريقة الدفع</label>
+  <div class="pm">
+    <label><input type="radio" name="pay" value="جوال باي" checked><span>📱 جوال باي</span></label>
+    <label><input type="radio" name="pay" value="باي بال"><span>💳 باي بال</span></label>
   </div>
+  <p class="hint">نرسل لك بيانات الحساب للدفع بعد تأكيد الطلب على واتساب.</p>
+  <button class="go" id="go" type="button">💬 إرسال الطلب عبر واتساب</button>
+</section>
 
-  <h2>طرق الدفع</h2>
-  <p class="sub">ادفع بالطريقة الأنسب لك</p>
-  <div class="pay">
-    <div class="pm"><div class="ic" style="background:linear-gradient(135deg,#ef4444,#f97316)">📱</div><h3>جوال باي</h3><p>حوّل المبلغ عبر جوال باي وأرسل لنا الإيصال</p></div>
-    <div class="pm"><div class="ic" style="background:linear-gradient(135deg,#2563eb,#0ea5e9)">💳</div><h3>باي بال</h3><p>ادفع عبر باي بال بأمان، وتواصل معنا لتفاصيل الحساب</p></div>
-  </div>
-
-  <h2>كيف تطلب؟</h2>
-  <p class="sub">ثلاث خطوات بسيطة</p>
-  <div class="steps">
-    <div class="st">اختر الباقة وتواصل معنا على واتساب</div>
-    <div class="st">ادفع عبر جوال باي أو باي بال</div>
-    <div class="st">أرسل ID حسابك واستلم جواهرك بسرعة</div>
-  </div>
-
-  <footer>© MAFY STORE · shop1game<br>هذا المتجر غير تابع رسمياً لشركة Garena أو لعبة Free Fire.</footer>
+<h2>كيف تطلب؟</h2>
+<div class="how">
+  <div class="st">اختر الباقة وأدخل الـ ID</div>
+  <div class="st">أرسل الطلب على واتساب</div>
+  <div class="st">ادفع واستلم شحنتك</div>
 </div>
-<a class="fab" href="https://wa.me/970598438915" target="_blank" rel="noopener" aria-label="واتساب">💬</a>
+
+<h2>أسئلة شائعة</h2>
+<details><summary>هل تحتاجون كلمة مرور حسابي؟</summary><p>لا أبدًا، نحتاج الـ ID فقط. لا تعطِ كلمة مرورك أو كود الدخول لأي أحد.</p></details>
+<details><summary>كيف أعرف الـ ID؟</summary><p>افتح اللعبة واضغط على صورة حسابك أعلى الشاشة، وسيظهر الرقم تحت اسمك. راجعه جيدًا قبل الإرسال.</p></details>
+<details><summary>ما طرق الدفع؟</summary><p>جوال باي وباي بال. بعد إرسال طلبك نرسل لك بيانات الدفع على واتساب.</p></details>
+
+<footer>© MAFY STORE · shop1game<br>هذا المتجر غير تابع رسميًا لشركة Garena أو لعبة Free Fire.</footer>
+</main>
+
+<div class="bar"><div class="wrap"><div id="b-txt">اختر باقتك</div><a href="#order" id="b-go">أكمل الطلب</a></div></div>
+
 <script>
 (function(){
- var P='970598438915',mob=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
- document.querySelectorAll('a[href^="https://wa.me/"]').forEach(function(a){
-  var t=a.getAttribute('data-t');
-  if(t){a.href='https://wa.me/'+P+'?text='+encodeURIComponent(t);}
-  a.addEventListener('click',function(e){
-   if(!mob)return;
-   var q=a.href.split('?')[1]||'';
-   e.preventDefault();
-   var fb=a.href;
-   window.location.href='whatsapp://send?phone='+P+(q?'&'+q:'');
-   setTimeout(function(){if(!document.hidden){window.open(fb,'_blank');}},1500);
-  });
- });
+var P='970598438915',mob=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent),sel=null;
+var gems=[[110,4],[230,8],[530,20],[1080,39],[2200,78]],sizes=[52,60,68,78,90];
+var more=[['الباقة الأسبوعية','عضوية',10,'📅'],['الباقة الشهرية','عضوية',39,'👑'],['بوياه باس','Booyah Pass',11,'🎟️']];
+function card(name,sub,price,icon,tag){var b=document.createElement('button');b.type='button';b.className='pack';b.setAttribute('aria-pressed','false');
+ b.innerHTML=(tag?'<span class="tag">'+tag+'</span>':'')+'<div class="ic">'+icon+'</div><div class="nm">'+name+(sub?'<small>'+sub+'</small>':'')+'</div><div class="pr">'+price+' <small>شيكل</small></div>';
+ b.onclick=function(){document.querySelectorAll('.pack').forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');sel={n:name,p:price};upd();};return b;}
+gems.forEach(function(g,i){document.getElementById('g-gems').appendChild(card(g[0]+' جوهرة','',g[1],'<svg width="'+sizes[i]+'" height="'+sizes[i]+'"><use href="#gem"/></svg>',i==4?'الأكبر':''));});
+more.forEach(function(m){document.getElementById('g-more').appendChild(card(m[0],m[1],m[2],m[3],''));});
+function upd(){document.getElementById('s-name').textContent=sel.n;document.getElementById('s-price').textContent=sel.p+' شيكل';
+ document.getElementById('b-txt').innerHTML=sel.n+' · <b>'+sel.p+' ₪</b>';document.getElementById('b-go').textContent='أكمل الطلب';}
+function openWA(msg){var q='text='+encodeURIComponent(msg),web='https://wa.me/'+P+'?'+q;
+ if(mob){window.location.href='whatsapp://send?phone='+P+'&'+q;setTimeout(function(){if(!document.hidden){window.open(web,'_blank');}},1500);}else{window.open(web,'_blank');}}
+document.querySelectorAll('a.wa').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();openWA('مرحباً MAFY STORE، أريد الاستفسار عن شحن فري فاير');});});
+document.getElementById('go').onclick=function(){
+ var id=document.getElementById('pid'),v=id.value.replace(/\D/g,'');id.classList.remove('err');
+ if(!sel){document.getElementById('gems').scrollIntoView();return;}
+ if(v.length<6){id.classList.add('err');id.focus();return;}
+ var pay=document.querySelector('input[name=pay]:checked').value;
+ openWA('مرحباً MAFY STORE، أريد طلب:\n'+sel.n+' بسعر '+sel.p+' شيكل\nID: '+v+'\nطريقة الدفع: '+pay);};
 })();
 </script>
 </body>
